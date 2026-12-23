@@ -1,0 +1,7 @@
+a = (int(3+5))
+b = (int(10-4))
+c = (int(6*7))
+d = (float(9/2))
+print("a={0},b={1},c={2},d={3}".format(a,b,c,d))
+print(a+b)
+print(c+d)
